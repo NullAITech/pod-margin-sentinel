@@ -20,7 +20,7 @@
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/pod-margin-sentinel.git
+git clone https://github.com/NullAITech/pod-margin-sentinel.git
 cd pod-margin-sentinel
 pip install -e .
 ./bin/pod-margin-sentinel --help
@@ -28,7 +28,7 @@ pod-margin-sentinel calc --retail 28.00 --wholesale 9.50 --shipping 4.99 --platf
 pod-margin-sentinel server --port 8120
 ```
 
-Open the workstation at `http://127.0.0.1:8120`. Zoth Studio dossier: https://zoth.nullai.tech/tools/pod-margin-sentinel
+Open the workstation at `http://127.0.0.1:8120`. Zoth Studio dossier: https://zoth.tech/tools/pod-margin-sentinel
 
 ## What It Does
 
@@ -85,7 +85,7 @@ flowchart LR
 ## Install
 
 ```bash
-git clone https://github.com/1nc0gn30/pod-margin-sentinel.git
+git clone https://github.com/NullAITech/pod-margin-sentinel.git
 cd pod-margin-sentinel
 pip install -e .
 ```
